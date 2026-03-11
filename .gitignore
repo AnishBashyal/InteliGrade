@@ -1,0 +1,56 @@
+# === Python ===
+venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+
+# === Node / Frontend ===
+frontend/node_modules/
+frontend/build/
+frontend/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === ML models & heavy assets (re-download or train locally) ===
+phi3-unsloth-grading-model/
+trocr-finetuned-model/
+
+# === Data & generated outputs (optional: remove from .gitignore to include) ===
+training_data/
+input_scans/
+output_boxes/
+validation_data/
+validation_input_scan/
+
+# === Environment & secrets ===
+.env
+.env.local
+.env.*.local
+*.pem
+
+# === OS & editor ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# === Large binaries / archives ===
+*.zip
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# === Misc ===
+*.bak
+.cache/

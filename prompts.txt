@@ -1,0 +1,17 @@
+algorithm
+data structure
+pointer
+recursion
+polymorphism
+asymptotic
+for (int i = 0; i < N; i++)
+while (node != NULL)
+int* my_ptr = &var;
+if (x == 0 && y > 1)
+node->next = head;
+printf("Hello, World!\n");
+(a + b) * (c - d)
+arr[i] = {key: val};
+0123456789
+#include <iostream>
+The quick brown fox jumps over the lazy dog.
